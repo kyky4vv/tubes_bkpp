@@ -77,7 +77,7 @@ func main() {
 
 		break 
 	}
-  fmt.Println("\n=== RINCIAN GAJI ===")
+  	fmt.Println("\n=== RINCIAN GAJI ===")
 	fmt.Printf("Nama Karyawan       : %s\n", nama)
 	fmt.Printf("Jabatan             : %s\n", jabatan)
 	fmt.Printf("Gaji Pokok          : Rp%.0f\n", gajiPokok)
